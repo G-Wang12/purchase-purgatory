@@ -29,6 +29,13 @@ An iMessage-native purchase purgatory agent that makes you think twice before im
 | $250-500    | 48 hours      |
 | Over $500   | 72 hours      |
 
+## Demo Video
+
+
+https://github.com/user-attachments/assets/3be39f86-6eb2-4a04-a66e-c4f2fe15d0df
+
+
+
 ## How It Works
 
 ```
@@ -209,6 +216,4 @@ src/
 - **Wishlist**: Track items you passed on but might want later
 - **Categories**: Custom purgatory rules for different product types
 
-## License
 
-MIT
